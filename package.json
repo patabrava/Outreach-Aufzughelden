@@ -1,0 +1,19 @@
+{
+  "name": "apify-lead-scraper",
+  "version": "0.1.0",
+  "description": "MVP actor orchestrating microworlds leads generator for targeted German roles",
+  "type": "module",
+  "scripts": {
+    "start": "node --experimental-vm-modules src/runBatchFromExcel.js",
+    "test": "node --experimental-vm-modules node_modules/jest/bin/jest.js --passWithNoTests",
+    "batch": "node --experimental-vm-modules src/runBatchFromExcel.js"
+  },
+  "dependencies": {
+    "apify-client": "^2.19.0",
+    "axios": "^1.12.2",
+    "dotenv": "^17.2.3",
+    "jest": "^30.2.0",
+    "nock": "^14.0.10",
+    "xlsx": "^0.18.5"
+  }
+}

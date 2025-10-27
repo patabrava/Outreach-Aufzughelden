@@ -1,0 +1,7 @@
+{
+  "companyName": "Aufzughelden GmbH",
+  "targetRoles": ["GF", "TechnischerLeiter"],
+  "roleExpansion": true,
+  "locations": ["Germany"],
+  "maxLeads": 50
+}
